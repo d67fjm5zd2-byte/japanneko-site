@@ -5,6 +5,7 @@
 - [日本ねこについて（運営・方針）](https://japanneko.com/about/)
 
 ## ブログ
+- [猫カフェの楽しみ方とマナー：初めてでも安心のチェックリスト](https://japanneko.com/blog/neko-cafe-manner/): 猫カフェに初めて行く人向けに、入店前に確認したいことやふれあいのマナー、撮影のルールをまとめました。猫にも自分にも気持ちよく過ごせる楽しみ方を紹介します。
 - [猫の爪とぎ対策と爪切りのコツ：家具を守る工夫と安全な切り方](https://japanneko.com/blog/neko-tsumetogi-tsumekiri/): 猫の爪とぎで家具が傷つく悩みと、自宅でできる爪切りの手順をまとめました。爪とぎ防止グッズの選び方や、血管を切らない切り方、出血したときの対処法も解説します。
 - [猫がふみふみする理由：子猫時代の名残と注意したいサイン](https://japanneko.com/blog/neko-fumifumi/): 猫が前足でふみふみする理由を解説します。子猫時代の授乳行動の名残や、毛布を吸う・甘噛みする子への対処法、注意したいサインもまとめました。
 - [猫の目の色の種類と意味：オッドアイが起こる理由](https://japanneko.com/blog/neko-me-no-iro/): 猫の目の色の種類・子猫の目の色が変わる時期・オッドアイが生まれる仕組みと白猫の聴覚との関係をまとめました。
@@ -21,6 +22,8 @@
 - [猫の寒さ対策ガイド：寒がりのサインと冬の部屋づくり7つのコツ](https://japanneko.com/blog/neko-samusa-taisaku/): 猫が寒いと感じているときのサインと冬の室温・湿度の目安、こたつや湯たんぽで気をつけたいことを、猫と暮らす人の目線でまとめました。
 
 ## 猫雑学
+- [猫の目でわかる気持ち5つ](https://japanneko.com/zatsugaku/me/)
+- [東京のおうち猫｜ころんと横になってくつろぐ猫がこちら](https://japanneko.com/zatsugaku/tokyo7_goron/)
 - [年末年始、猫の留守番は何日までOK？](https://japanneko.com/zatsugaku/blog_rusuban/)
 - [猫が安心してくらしているサイン5選](https://japanneko.com/zatsugaku/anshin_5sen/)
 - [東京のおうち猫｜じっと上を見上げる猫がこちら](https://japanneko.com/zatsugaku/tokyo6_miageru/)
