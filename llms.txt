@@ -5,6 +5,7 @@
 - [日本ねこについて（運営・方針）](https://japanneko.com/about/)
 
 ## ブログ
+- [猫の多頭飼いのコツ：新しい猫との引き合わせ方と環境づくり](https://japanneko.com/blog/neko-tatougai-kotsu/): 猫の多頭飼いを始めるときのコツをまとめました。新しい猫との段階的な引き合わせ方や、トイレ・食事場所の数の目安、ケンカを防ぐ環境づくりを紹介します。
 - [猫のストレスサインの見分け方：見逃したくない変化と対策](https://japanneko.com/blog/neko-stress-sign/): 猫がストレスを感じているときに見られるサインと、よくある原因、自宅でできる環境改善策をまとめました。病院に相談すべきタイミングも解説します。
 - [猫カフェの楽しみ方とマナー：初めてでも安心のチェックリスト](https://japanneko.com/blog/neko-cafe-manner/): 猫カフェに初めて行く人向けに、入店前に確認したいことやふれあいのマナー、撮影のルールをまとめました。猫にも自分にも気持ちよく過ごせる楽しみ方を紹介します。
 - [猫の爪とぎ対策と爪切りのコツ：家具を守る工夫と安全な切り方](https://japanneko.com/blog/neko-tsumetogi-tsumekiri/): 猫の爪とぎで家具が傷つく悩みと、自宅でできる爪切りの手順をまとめました。爪とぎ防止グッズの選び方や、血管を切らない切り方、出血したときの対処法も解説します。
@@ -23,6 +24,9 @@
 - [猫の寒さ対策ガイド：寒がりのサインと冬の部屋づくり7つのコツ](https://japanneko.com/blog/neko-samusa-taisaku/): 猫が寒いと感じているときのサインと冬の室温・湿度の目安、こたつや湯たんぽで気をつけたいことを、猫と暮らす人の目線でまとめました。
 
 ## 猫雑学
+- [猫の耳でわかる気持ち5つ](https://japanneko.com/zatsugaku/mimi/)
+- [東京のおうち猫｜窓辺でひなたぼっこする猫がこちら](https://japanneko.com/zatsugaku/tokyo9_madobe/)
+- [招き猫の意味と由来、右手・左手・色でどう変わる？](https://japanneko.com/zatsugaku/blog_manekineko/)
 - [東京のおうち猫｜ソファの背で目を細めてうとうとする猫がこちら](https://japanneko.com/zatsugaku/tokyo8_utouto/)
 - [猫に危ない年末年始の食べものと植物、3つのポイント](https://japanneko.com/zatsugaku/blog_nenmatsukiken/)
 - [猫雑学 #23｜ゴロゴロは、うれしいときだけの音ではないと言われています](https://japanneko.com/zatsugaku/zatsugaku23_gorogoro/)
