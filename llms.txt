@@ -5,6 +5,7 @@
 - [日本ねこについて（運営・方針）](https://japanneko.com/about/)
 
 ## ブログ
+- [猫のひげの役割とは：切ってはいけない理由とお手入れの注意点](https://japanneko.com/blog/neko-hige-yakuwari/): 猫のひげが持つセンサーとしての役割と、切ってはいけないとされる理由をまとめました。抜けたり折れたりしたときの注意点や、お手入れで気をつけたいポイントも紹介します。
 - [猫の多頭飼いのコツ：新しい猫との引き合わせ方と環境づくり](https://japanneko.com/blog/neko-tatougai-kotsu/): 猫の多頭飼いを始めるときのコツをまとめました。新しい猫との段階的な引き合わせ方や、トイレ・食事場所の数の目安、ケンカを防ぐ環境づくりを紹介します。
 - [猫のストレスサインの見分け方：見逃したくない変化と対策](https://japanneko.com/blog/neko-stress-sign/): 猫がストレスを感じているときに見られるサインと、よくある原因、自宅でできる環境改善策をまとめました。病院に相談すべきタイミングも解説します。
 - [猫カフェの楽しみ方とマナー：初めてでも安心のチェックリスト](https://japanneko.com/blog/neko-cafe-manner/): 猫カフェに初めて行く人向けに、入店前に確認したいことやふれあいのマナー、撮影のルールをまとめました。猫にも自分にも気持ちよく過ごせる楽しみ方を紹介します。
@@ -24,6 +25,8 @@
 - [猫の寒さ対策ガイド：寒がりのサインと冬の部屋づくり7つのコツ](https://japanneko.com/blog/neko-samusa-taisaku/): 猫が寒いと感じているときのサインと冬の室温・湿度の目安、こたつや湯たんぽで気をつけたいことを、猫と暮らす人の目線でまとめました。
 
 ## 猫雑学
+- [東京のおうち猫｜棚の上から見下ろす猫がこちら](https://japanneko.com/zatsugaku/tokyo10_tana/)
+- [猫がふみふみする理由と、注意したいサイン](https://japanneko.com/zatsugaku/blog_fumifumi/)
 - [猫の耳でわかる気持ち5つ](https://japanneko.com/zatsugaku/mimi/)
 - [東京のおうち猫｜窓辺でひなたぼっこする猫がこちら](https://japanneko.com/zatsugaku/tokyo9_madobe/)
 - [招き猫の意味と由来、右手・左手・色でどう変わる？](https://japanneko.com/zatsugaku/blog_manekineko/)
