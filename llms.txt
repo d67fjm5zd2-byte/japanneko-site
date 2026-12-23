@@ -5,6 +5,7 @@
 - [日本ねこについて（運営・方針）](https://japanneko.com/about/)
 
 ## ブログ
+- [猫の瞳が大きくなる・細くなる理由：瞳孔でわかる気持ちと注意サイン](https://japanneko.com/blog/neko-hitomi-ookisa-riyuu/): 猫の瞳孔が大きくなったり細くなったりするのはなぜか、光と感情それぞれの影響から解説します。注意したい病気のサインや動物病院に相談する目安も紹介します。
 - [猫の日（2月22日）の由来と楽しみ方：おうちでできるお祝いアイデア](https://japanneko.com/blog/neko-no-hi-yurai/): 2月22日が「猫の日」とされる由来と、おうちで楽しめるお祝いのアイデアをまとめました。語呂合わせの意味や制定の経緯も紹介します。
 - [猫のひげの役割とは：切ってはいけない理由とお手入れの注意点](https://japanneko.com/blog/neko-hige-yakuwari/): 猫のひげが持つセンサーとしての役割と、切ってはいけないとされる理由をまとめました。抜けたり折れたりしたときの注意点や、お手入れで気をつけたいポイントも紹介します。
 - [猫の多頭飼いのコツ：新しい猫との引き合わせ方と環境づくり](https://japanneko.com/blog/neko-tatougai-kotsu/): 猫の多頭飼いを始めるときのコツをまとめました。新しい猫との段階的な引き合わせ方や、トイレ・食事場所の数の目安、ケンカを防ぐ環境づくりを紹介します。
@@ -26,6 +27,8 @@
 - [猫の寒さ対策ガイド：寒がりのサインと冬の部屋づくり7つのコツ](https://japanneko.com/blog/neko-samusa-taisaku/): 猫が寒いと感じているときのサインと冬の室温・湿度の目安、こたつや湯たんぽで気をつけたいことを、猫と暮らす人の目線でまとめました。
 
 ## 猫雑学
+- [猫カフェの楽しみ方とマナー、初めてでも安心のチェックリスト](https://japanneko.com/zatsugaku/blog_cafemanner/)
+- [仲良しの猫2匹が見せるサイン5選](https://japanneko.com/zatsugaku/nakayoshi_5sen/)
 - [猫が何かを頼みたいときのサイン5選](https://japanneko.com/zatsugaku/onegai_5sen/)
 - [猫が遊びたいときのサイン5選](https://japanneko.com/zatsugaku/asobitai_5sen/)
 - [猫が満足しているときのサイン5選](https://japanneko.com/zatsugaku/manzoku_5sen/)
